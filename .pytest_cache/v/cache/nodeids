@@ -1,0 +1,14 @@
+[
+  "tests/test_material.py::TestMaterialContrato::test_contrato_prestar_cambia_estado",
+  "tests/test_material.py::TestMaterialMetodosConcretos::test_dar_de_baja_desde_DISPONIBLE",
+  "tests/test_material.py::TestMaterialMetodosConcretos::test_dar_de_baja_desde_PRESTADO_lanza_error",
+  "tests/test_material.py::TestMaterialMetodosConcretos::test_dar_de_baja_desde_RESERVADO",
+  "tests/test_material.py::TestMaterialMetodosConcretos::test_dar_de_baja_disponible",
+  "tests/test_material.py::TestMaterialMetodosConcretos::test_dar_de_baja_error_si_prestado",
+  "tests/test_material.py::TestMaterialMetodosConcretos::test_get_estado_inicial",
+  "tests/test_material.py::TestMaterialMetodosConcretos::test_reservar_exito",
+  "tests/test_material.py::TestMaterialStubReal::test_contrato_datos_basicos_consistentes",
+  "tests/test_material.py::TestMaterialStubReal::test_contrato_devolver_limpia_lector",
+  "tests/test_material.py::TestMaterialStubReal::test_contrato_prestar_cambia_estado_a_prestado",
+  "tests/test_material.py::test_instanciacion_directa_falla"
+]
